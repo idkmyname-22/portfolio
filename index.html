@@ -1,21 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lugesan</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lugesan | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio för Lugesan med presentation, projekt och kontaktinformation."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand">Lugesan</div>
+        <nav class="nav" aria-label="Huvudmeny">
+          <a href="#om-mig">Om mig</a>
+          <a href="#projekt">Projekt</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+      </header>
 
-<div class="startsida">
-    <div class="rectangle-1">
-        <div class="lugesan">Lugesan</div>
-    </div>
-    <div class="hej">
-        <div class="text">Hej</div>
-    </div>
-</div>
+      <main>
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow">Hej!</p>
+            <h1 id="hero-title">Jag är Lugesan</h1>
+            <p class="intro">
+              Jag bygger responsiva, moderna webbplatser med fokus på tydlig design,
+              användarupplevelse och hållbar kod.
+            </p>
+            <div class="cta-row">
+              <a class="button primary" href="#projekt">Se projekt</a>
+              <a class="button secondary" href="#kontakt">Kontakta mig</a>
+            </div>
+          </div>
 
-</body>
+          <aside class="profile-card" aria-label="Kort presentation">
+            <span class="card-label">Tillgänglig för</span>
+            <h2>Frontend & webdesign</h2>
+            <ul>
+              <li>HTML & CSS</li>
+              
+            </ul>
+          </aside>
+        </section>
+
+        <section class="info-grid" id="om-mig">
+          <article class="panel">
+            <h2>Om mig</h2>
+            <p>
+              Jag är en utvecklare som gillar rena gränssnitt, tydliga lösningar och en
+              smidig användarupplevelse.
+            </p>
+          </article>
+
+          <article class="panel" id="projekt">
+            <h2>Projekt</h2>
+            <p>
+              Jag arbetar med personliga portfolio-sidor, landing pages och förbättrade
+              webbupplevelser som ser bra ut på mobil och desktop.
+            </p>
+          </article>
+        </section>
+      </main>
+
+      <footer class="footer" id="kontakt">
+        <p>Kontakt: lugesan.ravindran@elev.ga.ntig.se</p>
+      </footer>
+    </div>
+  </body>
 </html>
