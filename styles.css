@@ -1,4 +1,4 @@
- :root {
+:root {
  --bg: #f5f5f3;
  --panel: #ffffff;
  --ink: #111111;
@@ -21,6 +21,7 @@ body {
  font-family: Inter, "Segoe UI", sans-serif;
  background: var(--bg);
  color: var(--ink);
+ transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 img {
@@ -34,6 +35,10 @@ img {
  padding-bottom: 32px;
 }
 
+/* ------------------------------ */
+/* TOPBAR + BUTTONS               */
+/* ------------------------------ */
+
 .topbar {
  display: flex;
  justify-content: space-between;
@@ -42,6 +47,7 @@ img {
  color: #ffffff;
  padding: 28px 56px;
  margin-top: 0;
+ transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .brand {
@@ -62,6 +68,7 @@ img {
  text-decoration: none;
  font-size: 1rem;
  opacity: 0.9;
+ transition: opacity 0.2s ease;
 }
 
 .nav a:hover,
@@ -69,6 +76,37 @@ img {
  opacity: 1;
  text-decoration: underline;
 }
+
+/* Buttons placed in topbar */
+.top-buttons {
+ display: flex;
+ gap: 12px;
+}
+
+/* Modern pill-style buttons */
+.button-modern {
+ padding: 10px 22px;
+ border-radius: 999px;
+ background: var(--accent);
+ color: #fff;
+ font-weight: 600;
+ border: none;
+ cursor: pointer;
+ transition: background 0.25s ease, transform 0.2s ease, color 0.3s ease;
+}
+
+.button-modern:hover {
+ background: #000;
+ transform: translateY(-2px);
+}
+
+.button-modern:active {
+ transform: scale(0.97);
+}
+
+/* ------------------------------ */
+/* HERO SECTION                   */
+/* ------------------------------ */
 
 .hero {
  display: grid;
@@ -141,12 +179,17 @@ h1 {
  color: var(--ink);
 }
 
+/* ------------------------------ */
+/* PROFILE CARD                   */
+/* ------------------------------ */
+
 .profile-card {
  background: #ffffff;
  border: 1px solid rgba(17, 17, 17, 0.08);
  border-radius: 24px;
  padding: 28px 24px;
  box-shadow: 0 18px 40px rgba(17, 17, 17, 0.06);
+ transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 .card-label {
@@ -170,6 +213,10 @@ h1 {
  line-height: 1.9;
 }
 
+/* ------------------------------ */
+/* INFO GRID                      */
+/* ------------------------------ */
+
 .info-grid {
  display: grid;
  grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -182,6 +229,7 @@ h1 {
  border-radius: 22px;
  padding: 26px 24px;
  border: 1px solid rgba(17, 17, 17, 0.06);
+ transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 .panel h2 {
@@ -196,13 +244,21 @@ h1 {
  line-height: 1.7;
 }
 
+/* ------------------------------ */
+/* FOOTER                         */
+/* ------------------------------ */
+
 .footer {
- display: flex;
- justify-content: center;
- align-items: center;
+ display: grid;
+grid-auto-flow: row;
+ place-items: center;
  padding: 28px 0 8px;
  color: var(--muted);
 }
+
+/* ------------------------------ */
+/* RESPONSIVE                     */
+/* ------------------------------ */
 
 @media (max-width: 700px) {
  .topbar {
@@ -233,4 +289,47 @@ h1 {
  .button {
    width: 100%;
  }
+}
+
+/* ------------------------------ */
+/* 🌙 DARK MODE                   */
+/* ------------------------------ */
+
+.dark-mode {
+ --bg: #0e0e0e;
+ --panel: #1a1a1a;
+ --ink: #f5f5f5;
+ --muted: #b5b5b5;
+ --accent: #ffffff;
+ --accent-soft: #2a2a2a;
+}
+
+.dark-mode .topbar {
+ background: var(--accent);
+ color: var(--bg);
+}
+
+.dark-mode .panel,
+.dark-mode .profile-card {
+ background: var(--panel);
+ border-color: rgba(255, 255, 255, 0.08);
+}
+
+.dark-mode .nav a {
+ color: var(--bg);
+}
+
+.dark-mode .button.primary {
+ background: var(--accent);
+ color: #000;
+}
+
+.dark-mode .button.secondary {
+ background: var(--accent-soft);
+ color: var(--ink);
+}
+
+.dark-mode .button-modern {
+ background: var(--accent);
+ color: #000;
 }
